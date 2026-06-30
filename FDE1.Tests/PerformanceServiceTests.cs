@@ -47,10 +47,10 @@ namespace FDE1.Tests
             {
                 PortfolioId = "P2",
                 ValuationDate = DateTime.UtcNow.Date,
-                BeginMarketValue = 1000m,
-                EndMarketValue = 1100m,
-                NetCashFlow = 0m,
-                BenchmarkStartValue = 100m,
+                BeginMarketValue = 1000,
+                EndMarketValue = 1100,
+                NetCashFlow = 0,
+                BenchmarkStartValue = 100,
                 BenchmarkEndValue = 101m
             };
 
